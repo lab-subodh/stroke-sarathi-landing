@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stroke Sarathi - Free Caregiver Support Program | ReLiva</title>
+    <meta name="description" content="Free 4-week training program for stroke caregivers. Learn safe transfers, daily care, and prevent complications. Live sessions + recordings. By ReLiva Physiotherapy.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .header-btn {
+            background: white;
+            color: #667eea;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .header-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .hero-tagline {
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: #ffd700;
+            color: #333;
+            padding: 18px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 20px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            background: #ffed4e;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 50px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Problem Section */
+        .problem {
+            background: white;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .problem-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-left: 4px solid #667eea;
+        }
+
+        .problem-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .problem-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .problem-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Solution Section */
+        .solution {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .solution-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .solution h2, .solution .section-subtitle {
+            color: white;
+        }
+
+        .solution-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .solution-feature {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+
+        .solution-feature-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Program Section */
+        .program {
+            background: white;
+        }
+
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .module-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            border-top: 5px solid #667eea;
+        }
+
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+
+        .module-number {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .module-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .module-topics {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .module-topics li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            color: #666;
+        }
+
+        .module-topics li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .module-topics li:last-child {
+            border-bottom: none;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            background: #f8f9fa;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+            position: relative;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            display: inline-block;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            line-height: 60px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .step h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .step p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: white;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .quote-icon {
+            font-size: 3rem;
+            color: #667eea;
+            opacity: 0.3;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: #667eea;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .author-info h4 {
+            font-size: 1rem;
+            color: #333;
+            margin-bottom: 3px;
+        }
+
+        .author-info p {
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: #f8f9fa;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+
+        .faq-item {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .faq-answer {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Enrollment Form Section */
+        .enrollment {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .enrollment h2, .enrollment .section-subtitle {
+            color: white;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 40px auto 0;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .required {
+            color: #f5576c;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: #2d3436;
+            color: white;
+            padding: 40px 20px 20px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #b2bec3;
+            line-height: 1.8;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #636e72;
+            color: #b2bec3;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .hero-stats {
+                gap: 20px;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .header-btn {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+
+            .form-container {
+                padding: 25px;
+            }
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            z-index: 1000;
+            transition: transform 0.3s;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">🤝</div>
+                <span>Stroke Sarathi</span>
+            </div>
+            <a href="#enroll" class="header-btn">Enroll Now - FREE</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>You Don't Have to Do This Alone</h1>
+            <p class="hero-subtitle">Free 4-Week Training Program for Stroke Caregivers</p>
+            <p class="hero-tagline">"Caregiving is not a duty—it's an act of love. Let us help you make it easier."</p>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Week Program</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Free Training</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">Live</span>
+                    <span class="stat-label">+ Recordings</span>
+                </div>
+            </div>
+
+            <a href="#enroll" class="cta-primary">Register for FREE - Next Batch Starts Soon</a>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem">
+        <div class="container">
+            <h2 class="section-title">We Understand What You're Going Through</h2>
+            <p class="section-subtitle">Caring for a stroke survivor is overwhelming. You're not trained for this, yet you're expected to know everything.</p>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">😰</div>
+                    <h3>Fear & Anxiety</h3>
+                    <p>"Am I doing this right? What if I hurt them? What if they fall?"</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-icon">😓</div>
+                    <h3>Physical Exhaustion</h3>
+                    <p>"My back hurts from lifting. I'm tired all the time. I don't know the safe way to help them."</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-icon">❓</div>
+                    <h3>Unanswered Questions</h3>
+                    <p>"How do I help with bathing? When should I call the doctor? Is this rash normal?"</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-icon">😔</div>
+                    <h3>Emotional Burden</h3>
+                    <p>"I feel guilty when I'm frustrated. I miss my old life. I'm afraid to admit I need help."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution">
+        <div class="container">
+            <div class="solution-content">
+                <h2 class="section-title">Introducing Stroke Sarathi</h2>
+                <p class="section-subtitle">Your companion on the caregiving journey. Professional training, practical skills, and emotional support—all in one place.</p>
+                
+                <div class="solution-features">
+                    <div class="solution-feature">
+                        <div class="solution-feature-icon">👨‍⚕️</div>
+                        <h3>Expert-Led Training</h3>
+                        <p>Taught by ReLiva's experienced physiotherapists and healthcare professionals</p>
+                    </div>
+                    
+                    <div class="solution-feature">
+                        <div class="solution-feature-icon">📹</div>
+                        <h3>Live + Recorded</h3>
+                        <p>Join live sessions or watch recordings at your convenience</p>
+                    </div>
+                    
+                    <div class="solution-feature">
+                        <div class="solution-feature-icon">🎯</div>
+                        <h3>Practical Skills</h3>
+                        <p>Learn by watching real demonstrations, not just theory</p>
+                    </div>
+                    
+                    <div class="solution-feature">
+                        <div class="solution-feature-icon">💬</div>
+                        <h3>WhatsApp Support</h3>
+                        <p>Get reminders, resources, and quick answers on WhatsApp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Structure -->
+    <section class="program">
+        <div class="container">
+            <h2 class="section-title">What You'll Learn</h2>
+            <p class="section-subtitle">4 comprehensive modules designed specifically for stroke caregivers in India</p>
+            
+            <div class="program-grid">
+                <div class="module-card">
+                    <div class="module-number">1</div>
+                    <h3>Your Role as Caregiver</h3>
+                    <ul class="module-topics">
+                        <li>Understanding stroke recovery</li>
+                        <li>Creating a safe home environment</li>
+                        <li>Daily routines & schedules</li>
+                        <li>Managing medications safely</li>
+                        <li>When to call the doctor</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">2</div>
+                    <h3>Mobility & Transfers</h3>
+                    <ul class="module-topics">
+                        <li>Safe bed-to-chair transfers</li>
+                        <li>Helping with bathroom safely</li>
+                        <li>Using walking aids properly</li>
+                        <li>Preventing falls</li>
+                        <li>Protecting your own back</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">3</div>
+                    <h3>Preventing Complications</h3>
+                    <ul class="module-topics">
+                        <li>Skin care & pressure sore prevention</li>
+                        <li>Proper positioning techniques</li>
+                        <li>Safe feeding & swallowing</li>
+                        <li>Recognizing warning signs</li>
+                        <li>Daily care routines</li>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">4</div>
+                    <h3>Mental Health & Self-Care</h3>
+                    <ul class="module-topics">
+                        <li>Recognizing depression in patients</li>
+                        <li>Managing patient emotions</li>
+                        <li>Avoiding caregiver burnout</li>
+                        <li>Your own mental health</li>
+                        <li>Building a support network</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Simple, flexible, and designed to fit your busy schedule</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Register for FREE</h3>
+                    <p>Fill the form below with your WhatsApp number. Enroll in 2 minutes.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Attend Live Sessions</h3>
+                    <p>Join weekly webinars every Wednesday at 8 PM. Ask questions in real-time.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Watch Recordings</h3>
+                    <p>Missed a session? Watch recordings at your convenience within 24 hours.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Get Certificate</h3>
+                    <p>Complete all 4 modules and receive your Caregiver Training Certificate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Caregivers Are Saying</h2>
+            <p class="section-subtitle">Real stories from people just like you</p>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">
+                        "I was terrified to help my father to the bathroom. After Module 2, I learned the safe transfer technique. Now I feel confident, and my back doesn't hurt anymore!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Mumbai | Caring for father</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">
+                        "The mental health module saved me. I didn't realize I was burned out until they explained the signs. Now I take 30 minutes for myself every day, and it's made all the difference."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Anjali Desai</h4>
+                            <p>Pune | Caring for mother</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">
+                        "I couldn't attend the live sessions because of my work schedule. But having the recordings on WhatsApp was a lifesaver. I watched them late at night and learned everything I needed."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <h4>Rahul Patil</h4>
+                            <p>Mumbai | Caring for wife</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Is this program really free?
+                    </div>
+                    <div class="faq-answer">
+                        Yes! Stroke Sarathi is 100% free. ReLiva believes every caregiver deserves proper training, regardless of their financial situation. There are no hidden costs.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What if I can't attend the live sessions?
+                    </div>
+                    <div class="faq-answer">
+                        No problem! Every live session is recorded and shared on WhatsApp within 24 hours. You can watch at your convenience. However, we encourage joining live to ask questions in real-time.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do I need any special equipment or technical knowledge?
+                    </div>
+                    <div class="faq-answer">
+                        All you need is a smartphone with WhatsApp and internet connection. We'll send you simple Zoom links to join the sessions. No technical skills required!
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How much time does it take each week?
+                    </div>
+                    <div class="faq-answer">
+                        Each live session is 1 hour (Wednesday 8-9 PM). If you watch recordings, you can pause and resume as needed. Total commitment: 4 hours over 4 weeks.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Is this program only for family members?
+                    </div>
+                    <div class="faq-answer">
+                        This program is designed for family caregivers. If you're a professional attendant or nurse, please contact ReLiva for specialized training programs.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What if my patient's condition is very different from others?
+                    </div>
+                    <div class="faq-answer">
+                        Every stroke is unique, but the core caregiving principles are the same. During Q&A sessions, you can ask specific questions about your situation. For individualized care, ReLiva also offers home physiotherapy consultations.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Will I get a certificate after completion?
+                    </div>
+                    <div class="faq-answer">
+                        Yes! After completing all 4 modules, you'll receive a digital Certificate of Completion from ReLiva Physiotherapy, recognizing your commitment to quality caregiving.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enrollment Form -->
+    <section class="enrollment" id="enroll">
+        <div class="container">
+            <h2 class="section-title">Register for FREE</h2>
+            <p class="section-subtitle">Join the next batch starting soon. Limited seats available!</p>
+            
+            <div class="form-container">
+                <form id="enrollmentForm">
+                    <div class="form-group">
+                        <label for="name">Your Name <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="whatsapp">WhatsApp Number <span class="required">*</span></label>
+                        <input type="tel" id="whatsapp" name="whatsapp" required placeholder="98XXXXXXXX (10 digits)" pattern="[0-9]{10}">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="relationship">Your Relationship to Patient <span class="required">*</span></label>
+                        <select id="relationship" name="relationship" required>
+                            <option value="">Select relationship</option>
+                            <option value="son">Son</option>
+                            <option value="daughter">Daughter</option>
+                            <option value="spouse">Spouse (Wife/Husband)</option>
+                            <option value="daughter-in-law">Daughter-in-law</option>
+                            <option value="son-in-law">Son-in-law</option>
+                            <option value="parent">Parent</option>
+                            <option value="sibling">Brother/Sister</option>
+                            <option value="friend">Friend</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="timeline">When did your loved one return home? <span class="required">*</span></label>
+                        <select id="timeline" name="timeline" required>
+                            <option value="">Select timeline</option>
+                            <option value="within-week">Within last 7 days</option>
+                            <option value="1-4-weeks">1-4 weeks ago</option>
+                            <option value="1-3-months">1-3 months ago</option>
+                            <option value="3-6-months">3-6 months ago</option>
+                            <option value="6plus-months">More than 6 months ago</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="city">City <span class="required">*</span></label>
+                        <input type="text" id="city" name="city" required placeholder="e.g., Mumbai, Pune">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="concerns">Your Biggest Concern Right Now (Optional)</label>
+                        <textarea id="concerns" name="concerns" placeholder="e.g., I'm worried about bathroom safety, I don't know how to help with bathing, etc."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Register for FREE - Secure Your Spot</button>
+                    
+                    <p style="margin-top: 20px; text-align: center; color: #666; font-size: 0.9rem;">
+                        By registering, you agree to receive program updates on WhatsApp. You can opt out anytime.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Stroke Sarathi</h3>
+                    <p>
+                        Stroke Sarathi is a free caregiver support program by ReLiva Physiotherapy. Our mission is to empower every stroke caregiver with the knowledge, skills, and confidence to provide quality care.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#program">Program Details</a></p>
+                    <p><a href="#testimonials">Success Stories</a></p>
+                    <p><a href="#faq">FAQs</a></p>
+                    <p><a href="#enroll">Register Now</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📧 Email: strokesarathi@reliva.in</p>
+                    <p>📱 WhatsApp: +91 98XXXXXXXX</p>
+                    <p>🌐 Website: www.reliva.in</p>
+                    <p>📍 Mumbai & Pune, Maharashtra</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>About ReLiva</h3>
+                    <p>
+                        ReLiva is India's leading physiotherapy and rehabilitation provider with 50+ centers across Maharashtra. Trusted by 100,000+ patients.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stroke Sarathi by ReLiva Physiotherapy. All rights reserved.</p>
+                <p style="margin-top: 10px;">Made with ❤️ for caregivers across India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919XXXXXXXXX?text=Hi!%20I%20want%20to%20enroll%20in%20Stroke%20Sarathi" class="whatsapp-float" target="_blank">
+        💬
+    </a>
+
+    <!-- Simple Form Submission Handler -->
+    <script>
+        document.getElementById('enrollmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = {
+                name: document.getElementById('name').value,
+                whatsapp: document.getElementById('whatsapp').value,
+                relationship: document.getElementById('relationship').value,
+                timeline: document.getElementById('timeline').value,
+                city: document.getElementById('city').value,
+                concerns: document.getElementById('concerns').value,
+                timestamp: new Date().toISOString()
+            };
+            
+            // In production, send this to your backend/Google Sheets/Form
+            console.log('Form Data:', formData);
+            
+            // Show success message
+            alert('🎉 Registration Successful!\n\nThank you, ' + formData.name + '!\n\nYou will receive a WhatsApp message within 24 hours with:\n✓ Program schedule\n✓ Zoom links\n✓ Preparation tips\n\nSee you at the first session!');
+            
+            // Reset form
+            this.reset();
+            
+            // Optional: Redirect to WhatsApp
+            // window.open('https://wa.me/919XXXXXXXXX?text=Hi!%20I%20just%20registered%20for%20Stroke%20Sarathi.%20My%20name%20is%20' + encodeURIComponent(formData.name), '_blank');
+        });
+    </script>
+</body>
+</html>
